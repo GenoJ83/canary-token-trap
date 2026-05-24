@@ -1,0 +1,21 @@
+{
+  "version": "1.0.0",
+  "tokens": [
+    {
+      "token_id": "prod-env-decoy",
+      "token_type": "API_KEY",
+      "value": "CANARY_API_9F8E7D6C5B4A3210",
+      "placement": "/opt/app/.env.backup",
+      "created_at": "2026-12-20T00:00:00+00:00",
+      "integrity_hmac": "example_placeholder_hmac"
+    },
+    {
+      "token_id": "wiki-url-trap",
+      "token_type": "WEB_URL",
+      "value": "https://canary.internal.example/t/CANARY_URL_1122334455667788",
+      "placement": "docs/internal-runbook.md",
+      "created_at": "2026-12-20T00:00:00+00:00",
+      "integrity_hmac": "example_placeholder_hmac2"
+    }
+  ]
+}
